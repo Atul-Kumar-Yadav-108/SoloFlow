@@ -1,0 +1,1 @@
+#SoloFlow is a simple, single-user personal task management application. It helps one person capture tasks, organize daily work, track deadlines and understand personal progress.
